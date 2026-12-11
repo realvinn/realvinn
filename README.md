@@ -4,6 +4,8 @@
 
 I build desktop apps and tools for working with AI coding agents. I write TypeScript, Rust, Swift and Python, for macOS, Windows and the browser.
 
+**Building [Conatus](https://github.com/conatushq):** software and research, built to persist.
+
 **Now:** rebuilding Stoke's core in Rust.
 
 ---
